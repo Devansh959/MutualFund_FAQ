@@ -1,7 +1,7 @@
 [
     {
         "Fund Name": "HDFC Mid Cap Fund Direct Growth",
-        "NAV": 231.181,
+        "NAV": 231.595,
         "Min SIP Amount": 100,
         "Fund Size": 100687.07,
         "Expense Ratio": "0.73",
@@ -11,7 +11,7 @@
     },
     {
         "Fund Name": "HDFC Silver ETF FoF Direct Growth",
-        "NAV": 25.8219,
+        "NAV": 24.7418,
         "Min SIP Amount": 100,
         "Fund Size": 3787.89,
         "Expense Ratio": "0.22",
@@ -21,7 +21,7 @@
     },
     {
         "Fund Name": "HDFC Flexi Cap Direct Plan Growth",
-        "NAV": 2430.899,
+        "NAV": 2438.962,
         "Min SIP Amount": 100,
         "Fund Size": 110441.27,
         "Expense Ratio": "0.74",
@@ -31,17 +31,17 @@
     },
     {
         "Fund Name": "HDFC Defence Fund Direct Growth",
-        "NAV": 32.461,
+        "NAV": 32.181,
         "Min SIP Amount": 100,
         "Fund Size": 11130.7,
-        "Expense Ratio": "0.88",
+        "Expense Ratio": "0.89",
         "Rating": null,
         "Risk": "Very High",
         "Category": "Equity"
     },
     {
         "Fund Name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
-        "NAV": 39.0864,
+        "NAV": 38.7104,
         "Min SIP Amount": 0,
         "Fund Size": 11488.11,
         "Expense Ratio": "0.2",
@@ -51,7 +51,7 @@
     },
     {
         "Fund Name": "HDFC Small Cap Fund Direct Growth",
-        "NAV": 156.321,
+        "NAV": 156.455,
         "Min SIP Amount": 100,
         "Fund Size": 38960.36,
         "Expense Ratio": "0.79",
@@ -61,7 +61,7 @@
     },
     {
         "Fund Name": "HDFC Balanced Advantage Fund Direct Growth",
-        "NAV": 588.833,
+        "NAV": 589.774,
         "Min SIP Amount": 100,
         "Fund Size": 101431.73,
         "Expense Ratio": "0.76",
@@ -71,7 +71,7 @@
     },
     {
         "Fund Name": "HDFC Multi Cap Fund Direct Growth",
-        "NAV": 20.311,
+        "NAV": 20.333,
         "Min SIP Amount": 100,
         "Fund Size": 19080.08,
         "Expense Ratio": "0.94",
@@ -81,7 +81,7 @@
     },
     {
         "Fund Name": "HDFC Short Term Fund Direct Plan Growth",
-        "NAV": 35.5622,
+        "NAV": 35.5536,
         "Min SIP Amount": 100,
         "Fund Size": 13966.76,
         "Expense Ratio": "0.39",
@@ -91,7 +91,7 @@
     },
     {
         "Fund Name": "HDFC BSE Sensex Index Fund Direct Growth",
-        "NAV": 798.4436,
+        "NAV": 802.5539,
         "Min SIP Amount": 100,
         "Fund Size": 8216.9,
         "Expense Ratio": "0.23",
@@ -101,17 +101,17 @@
     },
     {
         "Fund Name": "HDFC Pharma And Healthcare Fund Direct Growth",
-        "NAV": 24.588,
+        "NAV": 24.562,
         "Min SIP Amount": 100,
         "Fund Size": 3665.74,
-        "Expense Ratio": "1.07",
+        "Expense Ratio": "1.05",
         "Rating": 5,
         "Risk": "Very High",
         "Category": "Equity"
     },
     {
         "Fund Name": "HDFC Liquid Direct Plan Growth",
-        "NAV": 5653.7115,
+        "NAV": 5655.7336,
         "Min SIP Amount": 100,
         "Fund Size": 71083.13,
         "Expense Ratio": "0.2",
@@ -121,20 +121,20 @@
     },
     {
         "Fund Name": "HDFC Nifty Smallcap 250 Index Fund Direct Growth",
-        "NAV": 19.6602,
+        "NAV": 19.6105,
         "Min SIP Amount": 100,
         "Fund Size": 726.72,
-        "Expense Ratio": "0.4",
+        "Expense Ratio": "0.39",
         "Rating": 2,
         "Risk": "Very High",
         "Category": "Equity"
     },
     {
         "Fund Name": "HDFC Multi Asset Allocation Fund Direct Growth",
-        "NAV": 86.692,
+        "NAV": 86.704,
         "Min SIP Amount": 100,
         "Fund Size": 5685.81,
-        "Expense Ratio": "1.01",
+        "Expense Ratio": "1.02",
         "Rating": 3,
         "Risk": "Moderate Riskometer",
         "Category": "Hybrid"
