@@ -24,7 +24,7 @@
         "NAV": 2471.649,
         "Min SIP Amount": 100,
         "Fund Size": 124983.04,
-        "Expense Ratio": "0.74",
+        "Expense Ratio": "0.73",
         "Rating": 5,
         "Risk": "Moderately High",
         "Category": "Equity"
@@ -34,7 +34,7 @@
         "NAV": 33.131,
         "Min SIP Amount": 100,
         "Fund Size": 12530.79,
-        "Expense Ratio": "0.89",
+        "Expense Ratio": "0.88",
         "Rating": null,
         "Risk": "Very High",
         "Category": "Equity"
@@ -111,7 +111,7 @@
     },
     {
         "Fund Name": "HDFC Liquid Direct Plan Growth",
-        "NAV": 5671.6888,
+        "NAV": 5672.7814,
         "Min SIP Amount": 100,
         "Fund Size": 75878.05,
         "Expense Ratio": "0.2",
