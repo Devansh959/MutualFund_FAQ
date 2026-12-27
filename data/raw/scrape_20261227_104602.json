@@ -1,7 +1,7 @@
 [
     {
         "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-        "timestamp": "2026-12-26T10:39:56.162170",
+        "timestamp": "2026-12-27T10:45:56.247215",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -226,7 +226,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.444Z",
+                            "launch_date": "1999-12-09T18:30:00.534Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -2032,6 +2032,20 @@
                             }
                         ],
                         "historic_fund_expense": [
+                            {
+                                "expense_ratio": 0.73,
+                                "base_expense_ratio": 0.59,
+                                "as_on_date": "2026-12-24T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.73,
+                                "base_expense_ratio": 0.59,
+                                "as_on_date": "2026-12-23T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
                             {
                                 "expense_ratio": 0.73,
                                 "base_expense_ratio": 0.59,
@@ -13619,7 +13633,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "1TJzAGbXeSRfcXjdOQ2d/38TN1R9uJvAGxhaT4oGTuc=",
+                    "nonce": "bSJVkmwYGXYzxBpsiD4DU4GNAG2J4c86j8aXmm4tnaE=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -13631,7 +13645,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
-        "timestamp": "2026-12-26T10:39:56.761439",
+        "timestamp": "2026-12-27T10:45:56.715743",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -13840,7 +13854,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.541Z",
+                            "launch_date": "1999-12-09T18:30:00.755Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -13891,7 +13905,7 @@
                             },
                             {
                                 "type": "RANK_WITHIN_CATEGORY",
-                                "stat_1y": 8,
+                                "stat_1y": 9,
                                 "stat_3y": 4,
                                 "stat_5y": null,
                                 "stat_all": null,
@@ -23994,7 +24008,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "t+bxZJ0+HjDMxyunyGdd5GitdwshN0tgB1fmXlXEHCc=",
+                    "nonce": "HUOIoAQES3OirV/zaggLamjZ77s/SnQX3/wYcD0Trsc=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -24006,7 +24020,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-        "timestamp": "2026-12-26T10:39:57.283251",
+        "timestamp": "2026-12-27T10:45:57.158465",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -24231,7 +24245,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.585Z",
+                            "launch_date": "1999-12-09T18:30:00.729Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -24282,8 +24296,8 @@
                             },
                             {
                                 "type": "RANK_WITHIN_CATEGORY",
-                                "stat_1y": 19,
-                                "stat_3y": 6,
+                                "stat_1y": 20,
+                                "stat_3y": 7,
                                 "stat_5y": 1,
                                 "stat_all": null,
                                 "title": "Rank Within Category"
@@ -26250,6 +26264,27 @@
                             }
                         ],
                         "historic_fund_expense": [
+                            {
+                                "expense_ratio": 0.74,
+                                "base_expense_ratio": 0.56,
+                                "as_on_date": "2026-12-24T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.74,
+                                "base_expense_ratio": 0.56,
+                                "as_on_date": "2026-12-23T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.74,
+                                "base_expense_ratio": 0.56,
+                                "as_on_date": "2026-12-22T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
                             {
                                 "expense_ratio": 0.74,
                                 "base_expense_ratio": 0.56,
@@ -37799,8 +37834,8 @@
                                 "scheme_type": "Growth",
                                 "logo_url": "https://assets-netstorage.groww.in/mf-assets/logos/hsbc_groww.png",
                                 "groww_scheme_code": "INF336L01DH5",
-                                "expense_ratio": "1.24",
-                                "base_expense_ratio": "0.89",
+                                "expense_ratio": "1.25",
+                                "base_expense_ratio": "0.9",
                                 "swp_frequencies": null,
                                 "tag": null,
                                 "sub_tag": null,
@@ -37823,7 +37858,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "2VFEL2/YD8GcFqxVCOjjnrJ1HlkZ25sHtuFWVFSpWp8=",
+                    "nonce": "ACXngOqiWotMVGZSbDQsy7/XjTcwOoIaPT/YfBMFdSs=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -37835,7 +37870,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth",
-        "timestamp": "2026-12-26T10:39:57.597839",
+        "timestamp": "2026-12-27T10:45:57.488322",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -38052,7 +38087,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.930Z",
+                            "launch_date": "1999-12-09T18:30:00.136Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -47305,7 +47340,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "TSWMttqK11z66Q7XknmbncbJGnVpC0BjOj5jzrvp0U4=",
+                    "nonce": "FFdqRH++sLlX49wvaeb2WmjCEY+w2iE3rXauJ0uFLuA=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -47317,7 +47352,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
-        "timestamp": "2026-12-26T10:39:57.997227",
+        "timestamp": "2026-12-27T10:45:57.937708",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -47534,7 +47569,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.346Z",
+                            "launch_date": "1999-12-09T18:30:00.472Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -47585,7 +47620,7 @@
                             },
                             {
                                 "type": "RANK_WITHIN_CATEGORY",
-                                "stat_1y": 14,
+                                "stat_1y": 15,
                                 "stat_3y": 7,
                                 "stat_5y": 7,
                                 "stat_all": null,
@@ -59634,7 +59669,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "L27lObyjOdRCY8JLZLN5umwWRjLTynx8qJiUYKbpNa4=",
+                    "nonce": "VS+wz74xyqeUjmusnxl9gQ2ahkdTtSQGqIDEXuh7oYQ=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -59646,7 +59681,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-        "timestamp": "2026-12-26T10:39:58.562742",
+        "timestamp": "2026-12-27T10:45:58.413212",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -59871,7 +59906,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.849Z",
+                            "launch_date": "1999-12-09T18:30:00.268Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -73483,7 +73518,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "11zuvFadjcvKx8yXbPVoXB4imiGOeF4PVCUNrekHzSs=",
+                    "nonce": "MbTdQNPmVw+dHRhdXrcwhlO89A7a9OdSJwIKu/Y4yKk=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -73495,7 +73530,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth",
-        "timestamp": "2026-12-26T10:39:58.785255",
+        "timestamp": "2026-12-27T10:45:58.850586",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -73720,7 +73755,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.297Z",
+                            "launch_date": "1999-12-09T18:30:00.976Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -73771,7 +73806,7 @@
                             },
                             {
                                 "type": "RANK_WITHIN_CATEGORY",
-                                "stat_1y": 31,
+                                "stat_1y": 35,
                                 "stat_3y": 14,
                                 "stat_5y": 1,
                                 "stat_all": null,
@@ -90953,7 +90988,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "s6n+NEd9mpt7Kl/xqHrKwoUlwzydjANCoiWz45wLSR8=",
+                    "nonce": "iRHyhJoexRJsvScp5TV7uaxwWNp5bGqnZ230Hecfmjs=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -90965,7 +91000,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
-        "timestamp": "2026-12-26T10:39:59.145346",
+        "timestamp": "2026-12-27T10:45:59.221712",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -91182,7 +91217,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.643Z",
+                            "launch_date": "1999-12-09T18:30:00.098Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -105166,7 +105201,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "qkSXwuEoag7Fr/jZPe19Uh29NeZbfgA1ihBFzUmRSQg=",
+                    "nonce": "77pWNiPadcIYtVbdsOcCBy2RPDeP4z5uAJdTeAUVeGg=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -105178,7 +105213,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-short-term-opportunities-fund-direct-growth",
-        "timestamp": "2026-12-26T10:40:00.418282",
+        "timestamp": "2026-12-27T10:46:00.133352",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -105411,7 +105446,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.364Z",
+                            "launch_date": "1999-12-09T18:30:00.701Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -108026,6 +108061,20 @@
                             }
                         ],
                         "historic_fund_expense": [
+                            {
+                                "expense_ratio": 0.39,
+                                "base_expense_ratio": 0.33,
+                                "as_on_date": "2026-12-24T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.39,
+                                "base_expense_ratio": 0.33,
+                                "as_on_date": "2026-12-23T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
                             {
                                 "expense_ratio": 0.39,
                                 "base_expense_ratio": 0.33,
@@ -119599,7 +119648,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "OT7XTEGP7kaw+MT1pqAt+rm9R5eCBJ0fJSugW8Nprnc=",
+                    "nonce": "FxiytbDY/maCX0igVR2OwRbEbDjlIqZrMXcjtuNzQa8=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -119611,7 +119660,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-bse-sensex-index-fund-direct-growth",
-        "timestamp": "2026-12-26T10:40:00.846050",
+        "timestamp": "2026-12-27T10:46:00.592219",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -119836,7 +119885,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.216Z",
+                            "launch_date": "1999-12-09T18:30:00.959Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -119887,8 +119936,8 @@
                             },
                             {
                                 "type": "RANK_WITHIN_CATEGORY",
-                                "stat_1y": 100,
-                                "stat_3y": 77,
+                                "stat_1y": 101,
+                                "stat_3y": 78,
                                 "stat_5y": 62,
                                 "stat_all": null,
                                 "title": "Rank Within Category"
@@ -120939,6 +120988,48 @@
                             }
                         ],
                         "historic_fund_expense": [
+                            {
+                                "expense_ratio": 0.23,
+                                "base_expense_ratio": 0.18,
+                                "as_on_date": "2026-12-24T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.23,
+                                "base_expense_ratio": 0.18,
+                                "as_on_date": "2026-12-23T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.23,
+                                "base_expense_ratio": 0.18,
+                                "as_on_date": "2026-12-22T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.23,
+                                "base_expense_ratio": 0.18,
+                                "as_on_date": "2026-12-21T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.23,
+                                "base_expense_ratio": 0.18,
+                                "as_on_date": "2026-12-20T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.23,
+                                "base_expense_ratio": 0.18,
+                                "as_on_date": "2026-12-19T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
                             {
                                 "expense_ratio": 0.23,
                                 "base_expense_ratio": 0.18,
@@ -132498,7 +132589,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "B7Qo1eBJPCXw1IrRY8YV8/Ncs4XEFSo4J2FI1wssjWA=",
+                    "nonce": "eNnULo098lWm1Ep0MtjilvEF7GOCh1YNAQ3QJRKSqLc=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -132510,7 +132601,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-pharma-and-healthcare-fund-direct-growth",
-        "timestamp": "2026-12-26T10:40:01.196037",
+        "timestamp": "2026-12-27T10:46:00.703331",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -132727,7 +132818,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.102Z",
+                            "launch_date": "1999-12-09T18:30:00.921Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -133983,6 +134074,41 @@
                             }
                         ],
                         "historic_fund_expense": [
+                            {
+                                "expense_ratio": 1.03,
+                                "base_expense_ratio": 0.72,
+                                "as_on_date": "2026-12-24T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 1.03,
+                                "base_expense_ratio": 0.72,
+                                "as_on_date": "2026-12-23T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 1.03,
+                                "base_expense_ratio": 0.72,
+                                "as_on_date": "2026-12-22T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 1.04,
+                                "base_expense_ratio": 0.73,
+                                "as_on_date": "2026-12-21T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 1.03,
+                                "base_expense_ratio": 0.72,
+                                "as_on_date": "2026-12-20T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
                             {
                                 "expense_ratio": 1.03,
                                 "base_expense_ratio": 0.72,
@@ -141193,7 +141319,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "tW/zsYtFln055DbDMJeMdfVlZ1lTxI5JCnMaq/rQTNg=",
+                    "nonce": "8DNokOMFZrnYF8NNnMiPC1vH7fauxBeYVyOBLBmqoNA=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -141205,7 +141331,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-liquid-fund-direct-growth",
-        "timestamp": "2026-12-26T10:40:01.708274",
+        "timestamp": "2026-12-27T10:46:01.066807",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -141422,7 +141548,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.015Z",
+                            "launch_date": "1999-12-09T18:30:00.659Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -141485,10 +141611,10 @@
                                 "scheme_code": "119091",
                                 "return1d": 0.02,
                                 "return1w": 0.11,
-                                "return1m": 0.55,
-                                "return3m": 1.58,
+                                "return1m": 0.56,
+                                "return3m": 1.59,
                                 "return6m": 3.19,
-                                "return9m": 5.1,
+                                "return9m": 5.09,
                                 "return1y": 6.6,
                                 "return2y": 6.61,
                                 "return3y": 6.87,
@@ -143604,8 +143730,8 @@
                                 "stock_search_id": null
                             }
                         ],
-                        "nav": 5677.989,
-                        "nav_date": "26-Dec-2026",
+                        "nav": 5679.1206,
+                        "nav_date": "27-Dec-2026",
                         "plan_type": "Direct",
                         "scheme_type": "Growth",
                         "alternate_scheme_type": null,
@@ -143921,13 +144047,13 @@
                             "return1d": null,
                             "return1w": null,
                             "return1m": null,
-                            "return3m": 6.68,
-                            "return6m": 6.44,
-                            "return9m": 6.55,
-                            "return1y": 6.59,
+                            "return3m": 6.71,
+                            "return6m": 6.46,
+                            "return9m": 6.56,
+                            "return1y": 6.6,
                             "return2y": 6.5,
                             "return3y": 6.64,
-                            "return4y": 6.75,
+                            "return4y": 6.76,
                             "return5y": 6.75,
                             "return7y": null,
                             "return10y": 6.09,
@@ -143938,7 +144064,7 @@
                             "standard_deviation": null,
                             "risk_rating": null,
                             "risk": null,
-                            "return_since_created": 6.28,
+                            "return_since_created": 6.29,
                             "cat_return3m": null,
                             "cat_return6m": null,
                             "cat_return1y": null,
@@ -143979,17 +144105,17 @@
                             "scheme_code": "119091",
                             "return1d": 0.02,
                             "return1w": 0.11,
-                            "return1m": 0.55,
-                            "return3m": 1.58,
+                            "return1m": 0.56,
+                            "return3m": 1.59,
                             "return6m": 3.19,
-                            "return9m": 5.1,
+                            "return9m": 5.09,
                             "return1y": 6.61,
                             "return2y": 13.67,
                             "return3y": 22.07,
                             "return4y": 30.67,
-                            "return5y": 36.96,
-                            "return7y": 47.49,
-                            "return10y": 80.01,
+                            "return5y": 36.98,
+                            "return7y": 47.5,
+                            "return10y": 80.02,
                             "return_default": null,
                             "mean_return": null,
                             "sharpe_ratio": null,
@@ -143997,14 +144123,14 @@
                             "standard_deviation": null,
                             "risk_rating": null,
                             "risk": null,
-                            "return_since_created": 24967.28,
-                            "cat_return3m": 76.7,
-                            "cat_return6m": 81.55,
-                            "cat_return1y": 45.8,
-                            "cat_return3y": 21.55,
-                            "cat_return5y": 35.95,
-                            "cat_return10y": 1174.68,
-                            "cat_return_since_launch": 2585.37,
+                            "return_since_created": 24972.27,
+                            "cat_return3m": 76.72,
+                            "cat_return6m": 81.56,
+                            "cat_return1y": 45.81,
+                            "cat_return3y": 21.54,
+                            "cat_return5y": 35.96,
+                            "cat_return10y": 1174.96,
+                            "cat_return_since_launch": 2585.87,
                             "rank3m": null,
                             "rank6m": null,
                             "rank1yr": null,
@@ -144056,6 +144182,20 @@
                             }
                         ],
                         "historic_fund_expense": [
+                            {
+                                "expense_ratio": 0.2,
+                                "base_expense_ratio": 0.17,
+                                "as_on_date": "2026-12-24T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.2,
+                                "base_expense_ratio": 0.17,
+                                "as_on_date": "2026-12-23T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
                             {
                                 "expense_ratio": 0.2,
                                 "base_expense_ratio": 0.17,
@@ -155408,9 +155548,9 @@
                                 "return3y": 6.95,
                                 "return1y": 6.7,
                                 "return5y": 6.58,
-                                "return1m": 0.55,
-                                "return3m": 1.58,
-                                "return6m": 3.24,
+                                "return1m": 0.58,
+                                "return3m": 1.62,
+                                "return6m": 3.25,
                                 "return_since_created": 6.89,
                                 "min_investment": 100,
                                 "groww_rating": 5,
@@ -155453,7 +155593,7 @@
                                 "return3y": 6.95,
                                 "return1y": 6.7,
                                 "return5y": 6.56,
-                                "return1m": 0.56,
+                                "return1m": 0.57,
                                 "return3m": 1.61,
                                 "return6m": 3.24,
                                 "return_since_created": 6.85,
@@ -155498,7 +155638,7 @@
                                 "return3y": 6.95,
                                 "return1y": 6.67,
                                 "return5y": 6.55,
-                                "return1m": 0.56,
+                                "return1m": 0.57,
                                 "return3m": 1.62,
                                 "return6m": 3.24,
                                 "return_since_created": 6.8,
@@ -155543,9 +155683,9 @@
                                 "return3y": 6.93,
                                 "return1y": 6.69,
                                 "return5y": 6.55,
-                                "return1m": 0.56,
-                                "return3m": 1.62,
-                                "return6m": 3.24,
+                                "return1m": 0.58,
+                                "return3m": 1.63,
+                                "return6m": 3.25,
                                 "return_since_created": 6.86,
                                 "min_investment": 5000,
                                 "groww_rating": 5,
@@ -155588,7 +155728,7 @@
                                 "return3y": 6.93,
                                 "return1y": 6.68,
                                 "return5y": 6.54,
-                                "return1m": 0.56,
+                                "return1m": 0.57,
                                 "return3m": 1.61,
                                 "return6m": 3.24,
                                 "return_since_created": 6.86,
@@ -155636,7 +155776,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "T9KWOkDLtF5WztvGrmb6mlNn0urJQFUJpDST1FwETO0=",
+                    "nonce": "o2LfK34sd0aP9/EK+xL/8YwGWSKFx7fma0xDdjdQhY0=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -155648,7 +155788,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-nifty-smallcap-250-index-fund-direct-growth",
-        "timestamp": "2026-12-26T10:40:02.315903",
+        "timestamp": "2026-12-27T10:46:01.641484",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -155881,7 +156021,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.312Z",
+                            "launch_date": "1999-12-09T18:30:00.578Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -160071,6 +160211,20 @@
                             }
                         ],
                         "historic_fund_expense": [
+                            {
+                                "expense_ratio": 0.39,
+                                "base_expense_ratio": 0.24,
+                                "as_on_date": "2026-12-24T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
+                            {
+                                "expense_ratio": 0.39,
+                                "base_expense_ratio": 0.24,
+                                "as_on_date": "2026-12-23T00:00:00",
+                                "frequency": null,
+                                "turn_over_ratio": null
+                            },
                             {
                                 "expense_ratio": 0.39,
                                 "base_expense_ratio": 0.24,
@@ -168683,7 +168837,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "Jc9Rb4ZbC/DPmtc0cX7FPA2MiLoQFc7/o0qw0ukIu/4=",
+                    "nonce": "apf9Kr+q5tOleKZ+dPebYj0lEihXWnoM6iNqdCX63Yk=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -168695,7 +168849,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-multi-asset-allocation-fund-direct-growth",
-        "timestamp": "2026-12-26T10:40:02.908180",
+        "timestamp": "2026-12-27T10:46:02.358756",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -168912,7 +169066,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.674Z",
+                            "launch_date": "1999-12-09T18:30:00.842Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -168963,9 +169117,9 @@
                             },
                             {
                                 "type": "RANK_WITHIN_CATEGORY",
-                                "stat_1y": 20,
-                                "stat_3y": 9,
-                                "stat_5y": 5,
+                                "stat_1y": 31,
+                                "stat_3y": 19,
+                                "stat_5y": 12,
                                 "stat_all": null,
                                 "title": "Rank Within Category"
                             }
@@ -168994,7 +169148,7 @@
                                 "risk_rating": null,
                                 "risk": "Very High",
                                 "return_since_created": 11.29,
-                                "cat_return3m": -0.25,
+                                "cat_return3m": -0.24,
                                 "cat_return6m": 0.3,
                                 "cat_return1y": 1.18,
                                 "cat_return3y": 12.12,
@@ -183353,7 +183507,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "wTny2bWvpbkosXl7vtyU6MZkARB+CNiXvaSJRQb/59Y=",
+                    "nonce": "C7UFeV/Qa9Q5/sSjidxgjw1pSENznRtXPuy08ZxRNKo=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
