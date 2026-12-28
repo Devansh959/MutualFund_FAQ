@@ -1,7 +1,7 @@
 [
     {
         "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-        "timestamp": "2026-12-27T10:45:56.247215",
+        "timestamp": "2026-12-28T12:30:52.898762",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -226,7 +226,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.534Z",
+                            "launch_date": "1999-12-09T18:30:00.183Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -13633,7 +13633,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "bSJVkmwYGXYzxBpsiD4DU4GNAG2J4c86j8aXmm4tnaE=",
+                    "nonce": "K90awIT5vcDe+lHUvhXfO2rkI7dNhLcfBeQzngdrWTM=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -13645,7 +13645,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
-        "timestamp": "2026-12-27T10:45:56.715743",
+        "timestamp": "2026-12-28T12:30:53.336388",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -13854,7 +13854,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.755Z",
+                            "launch_date": "1999-12-09T18:30:00.583Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -24008,7 +24008,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "HUOIoAQES3OirV/zaggLamjZ77s/SnQX3/wYcD0Trsc=",
+                    "nonce": "zvO4TzF8qBkE7xg5XA1y54afIQ+ThD200Vhg8ur1I84=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -24020,7 +24020,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-        "timestamp": "2026-12-27T10:45:57.158465",
+        "timestamp": "2026-12-28T12:30:53.926318",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -24245,7 +24245,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.729Z",
+                            "launch_date": "1999-12-09T18:30:00.117Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -37858,7 +37858,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "ACXngOqiWotMVGZSbDQsy7/XjTcwOoIaPT/YfBMFdSs=",
+                    "nonce": "lRWmARCWPeHhRUgMO4iVVpIxM/7cWN6pKEqjadgh0VY=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -37870,7 +37870,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth",
-        "timestamp": "2026-12-27T10:45:57.488322",
+        "timestamp": "2026-12-28T12:30:54.367968",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -38087,7 +38087,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.136Z",
+                            "launch_date": "1999-12-09T18:30:00.844Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -47340,7 +47340,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "FFdqRH++sLlX49wvaeb2WmjCEY+w2iE3rXauJ0uFLuA=",
+                    "nonce": "C786KitImdyPmVj4x8TcobGNeVdutClqpZ4MyKTWnI0=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -47352,7 +47352,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
-        "timestamp": "2026-12-27T10:45:57.937708",
+        "timestamp": "2026-12-28T12:30:54.755312",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -47569,7 +47569,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.472Z",
+                            "launch_date": "1999-12-09T18:30:00.478Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -59669,7 +59669,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "VS+wz74xyqeUjmusnxl9gQ2ahkdTtSQGqIDEXuh7oYQ=",
+                    "nonce": "BzpOdX6Txz6ORjIeOryDNDV8YvFP8qXJ1Uoxx+eM00E=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -59681,7 +59681,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-        "timestamp": "2026-12-27T10:45:58.413212",
+        "timestamp": "2026-12-28T12:30:55.274801",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -59906,7 +59906,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.268Z",
+                            "launch_date": "1999-12-09T18:30:00.827Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -73518,7 +73518,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "MbTdQNPmVw+dHRhdXrcwhlO89A7a9OdSJwIKu/Y4yKk=",
+                    "nonce": "npMg1cUEpxAIZvuV0fIPIAxfDsEMHWy3u73hkooMqKs=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -73530,7 +73530,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth",
-        "timestamp": "2026-12-27T10:45:58.850586",
+        "timestamp": "2026-12-28T12:30:55.803936",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -73755,7 +73755,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.976Z",
+                            "launch_date": "1999-12-09T18:30:00.136Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -90988,7 +90988,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "iRHyhJoexRJsvScp5TV7uaxwWNp5bGqnZ230Hecfmjs=",
+                    "nonce": "CkByWxdtz2sxLjZjv160gs2gZTmQrRFnpG4AmdEtO9s=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -91000,7 +91000,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
-        "timestamp": "2026-12-27T10:45:59.221712",
+        "timestamp": "2026-12-28T12:30:56.443382",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -91217,7 +91217,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.098Z",
+                            "launch_date": "1999-12-09T18:30:00.031Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -105201,7 +105201,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "77pWNiPadcIYtVbdsOcCBy2RPDeP4z5uAJdTeAUVeGg=",
+                    "nonce": "XATD0+o/nKnr57K2zYtVNNhnh1S6TeyUq1bsOVPoibc=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -105213,7 +105213,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-short-term-opportunities-fund-direct-growth",
-        "timestamp": "2026-12-27T10:46:00.133352",
+        "timestamp": "2026-12-28T12:30:57.236796",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -105446,7 +105446,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.701Z",
+                            "launch_date": "1999-12-09T18:30:00.917Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -119648,7 +119648,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "FxiytbDY/maCX0igVR2OwRbEbDjlIqZrMXcjtuNzQa8=",
+                    "nonce": "DFYRAEC9ftKk0qpBmMcqehYPFTcx5lQpTY7ji4hcwZE=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -119660,7 +119660,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-bse-sensex-index-fund-direct-growth",
-        "timestamp": "2026-12-27T10:46:00.592219",
+        "timestamp": "2026-12-28T12:30:58.044754",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -119885,7 +119885,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.959Z",
+                            "launch_date": "1999-12-09T18:30:00.923Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -132589,7 +132589,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "eNnULo098lWm1Ep0MtjilvEF7GOCh1YNAQ3QJRKSqLc=",
+                    "nonce": "jyugAR7+W5pdQq0ZAoeMjgt0X/SSyPfAjt0a9O0bQbs=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -132601,7 +132601,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-pharma-and-healthcare-fund-direct-growth",
-        "timestamp": "2026-12-27T10:46:00.703331",
+        "timestamp": "2026-12-28T12:30:58.500569",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -132818,7 +132818,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.921Z",
+                            "launch_date": "1999-12-09T18:30:00.018Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -141319,7 +141319,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "8DNokOMFZrnYF8NNnMiPC1vH7fauxBeYVyOBLBmqoNA=",
+                    "nonce": "myW82Lo0HS2+9FMfmugEH3y02zizVPcgFJKU+IqR59M=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -141331,7 +141331,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-liquid-fund-direct-growth",
-        "timestamp": "2026-12-27T10:46:01.066807",
+        "timestamp": "2026-12-28T12:30:59.017405",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -141548,7 +141548,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.659Z",
+                            "launch_date": "1999-12-09T18:30:00.696Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -144047,11 +144047,11 @@
                             "return1d": null,
                             "return1w": null,
                             "return1m": null,
-                            "return3m": 6.71,
-                            "return6m": 6.46,
-                            "return9m": 6.56,
-                            "return1y": 6.6,
-                            "return2y": 6.5,
+                            "return3m": 6.73,
+                            "return6m": 6.47,
+                            "return9m": 6.57,
+                            "return1y": 6.61,
+                            "return2y": 6.51,
                             "return3y": 6.64,
                             "return4y": 6.76,
                             "return5y": 6.75,
@@ -144124,13 +144124,13 @@
                             "risk_rating": null,
                             "risk": null,
                             "return_since_created": 24972.27,
-                            "cat_return3m": 76.72,
-                            "cat_return6m": 81.56,
-                            "cat_return1y": 45.81,
-                            "cat_return3y": 21.54,
-                            "cat_return5y": 35.96,
-                            "cat_return10y": 1174.96,
-                            "cat_return_since_launch": 2585.87,
+                            "cat_return3m": 76.73,
+                            "cat_return6m": 81.57,
+                            "cat_return1y": 45.82,
+                            "cat_return3y": 21.55,
+                            "cat_return5y": 35.97,
+                            "cat_return10y": 1174.97,
+                            "cat_return_since_launch": 2585.88,
                             "rank3m": null,
                             "rank6m": null,
                             "rank1yr": null,
@@ -155776,7 +155776,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "o2LfK34sd0aP9/EK+xL/8YwGWSKFx7fma0xDdjdQhY0=",
+                    "nonce": "06WZOXv09b4Rsom+vDCVKWLlTAiayLJkfqa4DRTIrBo=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -155788,7 +155788,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-nifty-smallcap-250-index-fund-direct-growth",
-        "timestamp": "2026-12-27T10:46:01.641484",
+        "timestamp": "2026-12-28T12:30:59.618014",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -156021,7 +156021,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.578Z",
+                            "launch_date": "1999-12-09T18:30:00.148Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -168837,7 +168837,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "apf9Kr+q5tOleKZ+dPebYj0lEihXWnoM6iNqdCX63Yk=",
+                    "nonce": "lLLizjBRSqr4o6N8eB8FvzqifJhoQa2vwbMHGNQrLcM=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
@@ -168849,7 +168849,7 @@
     },
     {
         "url": "https://groww.in/mutual-funds/hdfc-multi-asset-allocation-fund-direct-growth",
-        "timestamp": "2026-12-27T10:46:02.358756",
+        "timestamp": "2026-12-28T12:31:00.350270",
         "raw_data": {
             "props": {
                 "pageProps": {
@@ -169066,7 +169066,7 @@
                             "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
                             "phone": "022 \u2013 66316333",
                             "aum": 1001290.28480258,
-                            "launch_date": "1999-12-09T18:30:00.842Z",
+                            "launch_date": "1999-12-09T18:30:00.834Z",
                             "email": "shareholders.relations@hdfcfund.com",
                             "rank": "2",
                             "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of \u20b92,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -183507,7 +183507,7 @@
             "gip": true,
             "scriptLoader": [
                 {
-                    "nonce": "C7UFeV/Qa9Q5/sSjidxgjw1pSENznRtXPuy08ZxRNKo=",
+                    "nonce": "Vo+Gh4wvtNMzctS1NHUhIS/VpLaZ3e0uTFOJEixIMvY=",
                     "strategy": "afterInteractive",
                     "dangerouslySetInnerHTML": {
                         "__html": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=!0;j.src='https://www.googletagmanager.com/gtm.js?refresh=1&id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-T7VTWPR')"
